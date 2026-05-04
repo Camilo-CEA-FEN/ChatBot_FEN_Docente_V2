@@ -20,7 +20,7 @@
         <div class="max-w-6xl mx-auto flex justify-between items-center">
             <div class="flex items-center gap-2">
                 <span class="font-bold tracking-tighter text-xl">FEN</span>
-                <span class="text-blue-200 border-l border-blue-400 pl-2 ml-2 text-sm uppercase tracking-widest">Informe de Inversión</span>
+                <span class="text-blue-200 border-l border-blue-400 pl-2 ml-2 text-sm uppercase tracking-widest">Informe de Inversión (Escenario Optimista)</span>
             </div>
             <div class="text-xs font-medium bg-white/10 px-3 py-1 rounded-full">ChatBot FEN Docente</div>
         </div>
@@ -31,7 +31,7 @@
         <!-- RESUMEN EJECUTIVO -->
         <header class="mb-10">
             <h1 class="text-3xl font-extrabold text-slate-900 mb-2">Proyección Financiera: Implementación Voiceflow</h1>
-            <p class="text-slate-600">Análisis de escalabilidad basado en planes Pro/Business y frecuencia de uso docente.</p>
+            <p class="text-slate-600">Análisis de escalabilidad con estimación de consumo optimizada (promedio $0.75 USD por conversación).</p>
         </header>
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
@@ -40,24 +40,29 @@
                 <h3 class="text-sm font-bold text-slate-500 uppercase mb-1">Opción A: Plan Pro</h3>
                 <div class="text-3xl font-black text-slate-900 mb-4">$60 <span class="text-sm font-normal text-slate-400">USD/mes</span></div>
                 <ul class="text-xs space-y-2 text-slate-600">
-                    <li class="flex items-center gap-2"> <span class="text-blue-500">●</span> Capacidad: ~80-100 conv.</li>
-                    <li class="flex items-center gap-2"> <span class="text-blue-500">●</span> Ideal para pilotaje inicial.</li>
+                    <li class="flex items-center gap-2"> <span class="text-blue-500">●</span> Capacidad Est.: ~80 - 120 conv.</li>
+                    <li class="flex items-center gap-2"> <span class="text-blue-500">●</span> Ideal para pilotaje y uso moderado.</li>
                 </ul>
             </div>
 
-            <div class="bg-slate-900 text-white p-6 rounded-2xl shadow-xl border-t-4 border-emerald-500">
+            <div class="bg-slate-900 text-white p-6 rounded-2xl shadow-xl border-t-4 border-emerald-500 relative">
+                <div class="absolute top-4 right-4 text-emerald-400 cursor-help" title="El mayor costo del plan Business se justifica en características empresariales (SSO, seguridad avanzada y soporte prioritario), no solo en un aumento proporcional de tokens (capacidad de conversación).">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z" />
+                    </svg>
+                </div>
                 <h3 class="text-sm font-bold text-slate-400 uppercase mb-1">Opción B: Plan Business</h3>
                 <div class="text-3xl font-black text-white mb-4">$150 <span class="text-sm font-normal text-slate-500">USD/mes</span></div>
                 <ul class="text-xs space-y-2 text-slate-300">
-                    <li class="flex items-center gap-2"> <span class="text-emerald-400">●</span> Capacidad: ~120-150 conv.</li>
-                    <li class="flex items-center gap-2"> <span class="text-emerald-400">●</span> Mayor seguridad y soporte.</li>
+                    <li class="flex items-center gap-2"> <span class="text-emerald-400">●</span> Capacidad Est.: ~180 - 200 conv.</li>
+                    <li class="flex items-center gap-2"> <span class="text-emerald-400">●</span> Incluye SSO, seguridad y soporte VIP.</li>
                 </ul>
             </div>
 
             <div class="bg-blue-600 text-white p-6 rounded-2xl shadow-lg">
-                <h3 class="text-sm font-bold text-blue-100 uppercase mb-1">Métrica de Consumo</h3>
-                <div class="text-3xl font-black text-white mb-4">~$1.00 <span class="text-sm font-normal text-blue-200">USD/conv.</span></div>
-                <p class="text-[11px] text-blue-100 italic">Costo estimado basado en tokens de conocimiento y procesamiento IA.</p>
+                <h3 class="text-sm font-bold text-blue-100 uppercase mb-1">Métrica de Consumo (Rango)</h3>
+                <div class="text-3xl font-black text-white mb-4">$0.50 - $1.00 <span class="text-sm font-normal text-blue-200">/conv.</span></div>
+                <p class="text-[11px] text-blue-100 italic">Costo variable optimizado según longitud del prompt y uso de tokens IA. Promedio usado para cálculos: $0.75 USD.</p>
             </div>
         </div>
 
@@ -65,8 +70,8 @@
         <section class="bg-white rounded-3xl p-8 card-shadow border border-slate-200 mb-8">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
                 <div>
-                    <h2 class="text-2xl font-bold text-slate-800">Escalabilidad de Servicio</h2>
-                    <p class="text-sm text-slate-500">¿A cuántos docentes podemos servir según su intensidad de uso?</p>
+                    <h2 class="text-2xl font-bold text-slate-800">Escalabilidad de Servicio (Escenario Optimista)</h2>
+                    <p class="text-sm text-slate-500">Proyección de docentes cubiertos basándonos en un costo promedio de $0.75 USD por conversación.</p>
                 </div>
                 <div class="flex gap-4">
                     <div class="flex items-center gap-2">
@@ -88,17 +93,17 @@
                 <div class="p-4 bg-slate-50 rounded-xl">
                     <p class="text-[10px] text-slate-400 uppercase font-bold">Uso Ligero</p>
                     <p class="text-lg font-bold text-slate-800">3 veces/mes</p>
-                    <p class="text-xs text-blue-600">Hasta 30-45 docentes</p>
+                    <p class="text-xs text-blue-600">Plan Pro: ~26 docentes</p>
                 </div>
                 <div class="p-4 bg-slate-50 rounded-xl border-x border-slate-200">
                     <p class="text-[10px] text-slate-400 uppercase font-bold">Uso Medio</p>
                     <p class="text-lg font-bold text-slate-800">5 veces/mes</p>
-                    <p class="text-xs text-blue-600">Hasta 18-28 docentes</p>
+                    <p class="text-xs text-blue-600">Plan Pro: ~16 docentes</p>
                 </div>
                 <div class="p-4 bg-slate-50 rounded-xl">
                     <p class="text-[10px] text-slate-400 uppercase font-bold">Uso Intensivo</p>
                     <p class="text-lg font-bold text-slate-800">7 veces/mes</p>
-                    <p class="text-xs text-blue-600">Hasta 13-20 docentes</p>
+                    <p class="text-xs text-blue-600">Plan Pro: ~11 docentes</p>
                 </div>
             </div>
         </section>
@@ -110,15 +115,15 @@
                     <span>&#x1F4A1;</span> Recomendación Estratégica
                 </h3>
                 <p class="text-sm text-emerald-800 leading-relaxed">
-                    Se sugiere iniciar con el <strong>Plan Pro ($60)</strong> para un grupo piloto de 15 a 20 docentes con uso moderado. Esto permite validar la tasa de conversión real y ajustar la base de conocimientos antes de escalar a un plan Business.
+                    Se sugiere iniciar con el <strong>Plan Pro ($60)</strong>. Con la optimización a ~$0.75 USD por interacción, podríamos cubrir cómodamente un piloto de 15 a 20 docentes en uso medio/alto, mitigando riesgos antes de requerir las funciones empresariales del plan Business.
                 </p>
             </div>
             <div class="bg-amber-50 border border-amber-100 p-6 rounded-2xl">
                 <h3 class="text-amber-900 font-bold mb-2 flex items-center gap-2">
-                    <span>&#x26A0;</span> Variable de Control
+                    <span>&#x26A0;</span> Nota sobre Plan Business
                 </h3>
                 <p class="text-sm text-amber-800 leading-relaxed">
-                    El costo de $1 USD por conversación es una estimación conservadora. Si las consultas son breves, la capacidad del Plan Pro podría aumentar hasta un 20%, permitiendo mayor cobertura.
+                    El salto a $150 USD no duplica estrictamente la capacidad de conversaciones. La prima de precio cubre exigencias de TI (Single Sign-On, integraciones avanzadas de seguridad). Se recomienda escalar a este plan solo si la FEN exige estas normativas de seguridad institucionales.
                 </p>
             </div>
         </section>
@@ -129,9 +134,12 @@
         const initChart = () => {
             const ctx = document.getElementById('projectionChart').getContext('2d');
             
-            // Datos calculados:
-            // Plan Pro (~90 conv): 3 veces -> 30 docentes | 5 veces -> 18 docentes | 7 veces -> 13 docentes
-            // Plan Bus (~140 conv): 3 veces -> 46 docentes | 5 veces -> 28 docentes | 7 veces -> 20 docentes
+            // Cálculos Escenario Optimista ($0.75/conv promedio):
+            // Capacidad Pro ($60): ~80 conversaciones totales.
+            // Capacidad Bus ($150): ~200 conversaciones totales. (Estimación asumiendo que el costo base de plataforma es ~50 y 100 va a consumo)
+            
+            // Plan Pro (80 conv): 3 usos -> 26 doc | 5 usos -> 16 doc | 7 usos -> 11 doc
+            // Plan Bus (200 conv): 3 usos -> 66 doc | 5 usos -> 40 doc | 7 usos -> 28 doc
 
             new Chart(ctx, {
                 type: 'bar',
@@ -140,14 +148,14 @@
                     datasets: [
                         {
                             label: 'Docentes cubiertos (Plan Pro)',
-                            data: [30, 18, 13],
+                            data: [26, 16, 11],
                             backgroundColor: '#3B82F6',
                             borderRadius: 8,
                             barThickness: 40
                         },
                         {
                             label: 'Docentes cubiertos (Plan Business)',
-                            data: [46, 28, 20],
+                            data: [66, 40, 28],
                             backgroundColor: '#1E293B',
                             borderRadius: 8,
                             barThickness: 40
@@ -168,7 +176,7 @@
                     scales: {
                         y: {
                             beginAtZero: true,
-                            title: { display: true, text: 'Número de Docentes', font: { size: 10 } },
+                            title: { display: true, text: 'Número de Docentes (Estimado)', font: { size: 10 } },
                             grid: { color: '#f1f5f9' }
                         },
                         x: {
